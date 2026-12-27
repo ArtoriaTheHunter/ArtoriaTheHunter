@@ -2,18 +2,19 @@
 I'm Ali
 - Computer engineer student
 - University Of Tehran
+- Iran
 
-I love math, video games, books, movies and series
+I love math, video games, books, drawing,  movies and series
   
   ------------
   
 - I'm currently learning C++
-- I know python/scratch
+- I know python / scratch / calculus 1 / basics of Discrete Math / geometry
   
   ------------
 - I am currently working on random projects(Game Logics, video games, calculator, and etc..)
 - 
-  (*I'll put my contact info for github in the near future*)
+  (*I'll put my contact info for GitHub in the near future*)
   
   
 <!--
