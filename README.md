@@ -9,7 +9,7 @@ I love math, video games, books, movies and series
   
   ------------
   
--- I'm currently learning C++
+- I'm currently learning C++
 - I know python/scratch
   
   ------------
