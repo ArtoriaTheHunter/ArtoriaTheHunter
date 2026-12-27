@@ -2,8 +2,6 @@
 I'm Ali
 - Computer engineer student
 - University Of Tehran
-  
-I am currently working on random projects(Game Logics, video games, calculator, and etc..)
 
 I love math, video games, books, movies and series
   
@@ -13,7 +11,7 @@ I love math, video games, books, movies and series
 - I know python/scratch
   
   ------------
-
+- I am currently working on random projects(Game Logics, video games, calculator, and etc..)
   (*I'll put my contact info for github in the near future*)
   
   
