@@ -12,6 +12,7 @@ I love math, video games, books, movies and series
   
   ------------
 - I am currently working on random projects(Game Logics, video games, calculator, and etc..)
+- 
   (*I'll put my contact info for github in the near future*)
   
   
