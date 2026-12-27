@@ -5,10 +5,10 @@ I'm Ali
 -  I am currently working on random projects(Game Logics, video games, calculator, and etc..)
 - I love math, video games, books, movies and series
   ------------
-- I'm learning C++
+- I'm currently learning C++
 - I know python/scratch
   ------------
-  This Profile is where (I put my projects)/(look for project ideas)
+  
   
 <!--
 **ArtoriaTheHunter/ArtoriaTheHunter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
