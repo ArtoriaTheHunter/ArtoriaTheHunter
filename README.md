@@ -13,6 +13,8 @@ I love math, video games, books, movies and series
 - I know python/scratch
   
   ------------
+
+  (*I'll put my contact info for github in the near future*)
   
   
 <!--
